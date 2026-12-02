@@ -33,7 +33,7 @@ export function SiteNav() {
     <header className="fixed left-0 right-0 top-0 z-50 box-border w-full bg-transparent px-4 pt-3 sm:px-6">
       <nav
         aria-label="Main navigation"
-        className="flex h-16 w-full items-center justify-between rounded-full border border-hairline bg-white/95 px-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] backdrop-blur-xl transition-all duration-300 sm:px-8"
+        className="flex h-16 w-full items-center justify-between rounded-full border border-white/15 bg-[#202A30]/85 px-5 shadow-[0_8px_32px_rgba(0,0,0,0.16)] backdrop-blur-xl transition-all duration-300 sm:px-8"
       >
         {/* Logo */}
         <a
@@ -41,7 +41,7 @@ export function SiteNav() {
           aria-label="BRIX — back to top"
           className="relative shrink-0 transition-transform duration-300 hover:scale-[1.03]"
         >
-          <Logo />
+          <Logo tone="light" />
         </a>
 
         {/* Desktop Navigation */}
@@ -50,7 +50,7 @@ export function SiteNav() {
             <li key={link.href}>
               <a
                 href={link.href}
-                className="relative whitespace-nowrap text-sm font-medium text-body transition-colors duration-300 hover:text-copper after:absolute after:-bottom-1 after:left-0 after:h-[2px] after:w-0 after:bg-copper after:transition-all after:duration-300 hover:after:w-full"
+                className="relative whitespace-nowrap text-sm font-medium text-white/85 transition-colors duration-300 hover:text-white after:absolute after:-bottom-1 after:left-0 after:h-[2px] after:w-0 after:bg-copper after:transition-all after:duration-300 hover:after:w-full"
               >
                 {link.label}
               </a>
@@ -62,7 +62,7 @@ export function SiteNav() {
         <div className="hidden shrink-0 lg:block">
           <a
             href="#partners"
-            className="inline-flex items-center rounded-lg bg-copper px-5 py-2.5 font-display text-sm font-semibold text-white shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:bg-copper-dark hover:shadow-md active:translate-y-0"
+            className="inline-flex items-center rounded-full border border-white/10 bg-copper px-6 py-3 font-display text-sm font-semibold text-white shadow-[0_4px_16px_rgba(196,125,72,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-copper-dark hover:shadow-[0_6px_22px_rgba(196,125,72,0.3)] active:translate-y-0"
           >
             Become a Founding Partner
           </a>
@@ -71,7 +71,7 @@ export function SiteNav() {
         {/* Mobile Menu Toggle */}
         <button
           type="button"
-          className="inline-flex h-10 w-10 items-center justify-center rounded-full text-ink transition-all duration-300 hover:bg-paper hover:text-copper active:scale-90 lg:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-full text-white transition-all duration-300 hover:bg-white/10 hover:text-copper active:scale-90 lg:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? "Close menu" : "Open menu"}
@@ -89,7 +89,7 @@ export function SiteNav() {
       <div
         id="mobile-menu"
         aria-hidden={!open}
-        className={`mt-2 w-full overflow-hidden rounded-2xl border border-hairline bg-white shadow-lg transition-all duration-300 ease-in-out lg:hidden ${
+        className={`mt-2 w-full overflow-hidden rounded-2xl border border-white/15 bg-[#202A30]/95 shadow-[0_12px_32px_rgba(0,0,0,0.2)] backdrop-blur-xl transition-all duration-300 ease-in-out lg:hidden ${
           open
             ? "max-h-[500px] translate-y-0 opacity-100"
             : "pointer-events-none max-h-0 -translate-y-2 border-transparent opacity-0"
@@ -111,7 +111,7 @@ export function SiteNav() {
               <a
                 href={link.href}
                 onClick={() => setOpen(false)}
-                className="block rounded-xl px-4 py-3 text-base font-medium text-body transition-all duration-200 hover:bg-paper hover:pl-6 hover:text-copper"
+                className="block rounded-xl px-4 py-3 text-base font-medium text-white/85 transition-all duration-200 hover:bg-white/10 hover:pl-6 hover:text-copper"
               >
                 {link.label}
               </a>
@@ -122,7 +122,7 @@ export function SiteNav() {
             <a
               href="#partners"
               onClick={() => setOpen(false)}
-              className="block rounded-xl bg-copper px-4 py-3 text-center font-display text-sm font-semibold text-white transition-colors duration-300 hover:bg-copper-dark"
+              className="block rounded-full bg-copper px-5 py-3 text-center font-display text-sm font-semibold text-white transition-all duration-300 hover:bg-copper-dark"
             >
               Become a Founding Partner
             </a>

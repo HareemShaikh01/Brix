@@ -118,26 +118,7 @@ export function MeetBrix() {
           </Reveal>
         </div>
 
-        {/* KEY MESSAGE */}
-        <Reveal delay={180}>
-          <div className="relative mt-12 flex items-center gap-4 overflow-hidden rounded-xl border border-copper/20 bg-white px-5 py-5 sm:px-7">
-            <div className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-copper-soft">
-              <span className="absolute h-2 w-2 rounded-full bg-copper brix-orbit" />
-              <span className="h-2 w-2 rounded-full bg-copper" />
-            </div>
-
-            <p className="font-display text-base font-bold leading-snug text-ink sm:text-lg">
-              Less manual input. More work taken care of.{" "}
-              <span className="text-copper-dark">
-                You stay in control.
-              </span>
-            </p>
-
-            <div className="absolute bottom-0 left-0 h-[2px] w-full bg-copper/10">
-              <div className="brix-line h-full w-full bg-copper" />
-            </div>
-          </div>
-        </Reveal>
+       
 
         {/* FOUR PRINCIPLES */}
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
