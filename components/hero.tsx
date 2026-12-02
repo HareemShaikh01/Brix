@@ -222,7 +222,7 @@ export function Hero() {
               >
                 <video
                   className="pointer-events-none absolute inset-0 h-full w-full object-cover"
-                  src="/video-compressed.mp4"
+                  src="/video.mp4"
                   muted
                   autoPlay
                   loop
@@ -350,7 +350,7 @@ export function Hero() {
                 <video
                   ref={modalVideoRef}
                   className="block max-h-[80vh] w-full bg-black object-contain"
-                  src="/video-compressed.mp4"
+                  src="/video.mp4"
                   controls
                   autoPlay
                   playsInline
